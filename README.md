@@ -52,5 +52,5 @@ I regularly publish articles and writeups on cybersecurity, networking, and CTFs
 <!-- BLOG-POST-LIST:END -->
 
 <p align="center">
-  <img src="./car.svg" alt="Cybersecurity illustration" width="650">
+  <img src="./car.svg" alt=" illustration" width="650">
 </p>
