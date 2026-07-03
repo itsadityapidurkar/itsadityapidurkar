@@ -44,8 +44,5 @@ I regularly publish articles and writeups on cybersecurity, networking, and CTFs
 - **Writeups:** https://writeups.adityapidurkar.in
 
 ### Recent Articles
-
-- How to Get Your CTF Listed on CTFtime
-- Agentic AI: The Next Big Cybersecurity Threat?
-- Nobody Talks About This Cyber Threat, But It's Everywhere
-- Setup Oracle VirtualBox in Windows 11
+<!-- BLOG-POST-LIST:START -->
+<!-- BLOG-POST-LIST:END -->
