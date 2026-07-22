@@ -45,10 +45,10 @@ I regularly publish articles and writeups on cybersecurity, networking, and CTFs
 
 ### Recent Articles
 <!-- BLOG-POST-LIST:START -->
+- [wp2shell: The Bug That Turned an Empty WordPress Install Into a Shell](https://dev.to/adityapidurkar/wp2shell-the-bug-that-turned-an-empty-wordpress-install-into-a-shell-2n2)
+- [How to Actually Protect Yourself From wp2shell &lpar;Not Just &quot;Update WordPress&quot;&rpar;](https://dev.to/adityapidurkar/how-to-actually-protect-yourself-from-wp2shell-not-just-update-wordpress-4ead)
 - [How to run Kali Linux from USB](https://dev.to/adityapidurkar/how-to-run-kali-linux-from-usb-5c5g)
 - [How to Get Your CTF Listed on CTFtime](https://dev.to/adityapidurkar/how-to-get-your-ctf-listed-on-ctftime-34dj)
-- [Agentic AI: The Next Big Cybersecurity Threat?](https://dev.to/adityapidurkar/agentic-ai-the-next-big-cybersecurity-threat-55dd)
-- [Nobody Talks About This Cyber Threat, But It&#39;s Everywhere](https://dev.to/adityapidurkar/nobody-talks-about-this-cyber-threat-but-its-everywhere-1482)
 <!-- BLOG-POST-LIST:END -->
 
 <p align="center">
