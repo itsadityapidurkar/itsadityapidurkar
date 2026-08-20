@@ -45,10 +45,10 @@ I regularly publish articles and writeups on cybersecurity, networking, and CTFs
 
 ### Recent Articles
 <!-- BLOG-POST-LIST:START -->
+- [Managing Hadoop Without the Headache: Introducing Hadoop Handler](https://dev.to/adityapidurkar/managing-hadoop-without-the-headache-introducing-hadoop-handler-2c80)
 - [Installing Apache Hadoop 3.4.2 on Linux 2026 &lpar;Single Node Cluster&rpar; Complete Step-by-Step Guide](https://dev.to/adityapidurkar/installing-apache-hadoop-342-on-linux-2026-single-node-cluster-complete-step-by-step-guide-2bnl)
 - [wp2shell: The Bug That Turned an Empty WordPress Install Into a Shell](https://dev.to/adityapidurkar/wp2shell-the-bug-that-turned-an-empty-wordpress-install-into-a-shell-2n2)
 - [How to Actually Protect Yourself From wp2shell &lpar;Not Just &quot;Update WordPress&quot;&rpar;](https://dev.to/adityapidurkar/how-to-actually-protect-yourself-from-wp2shell-not-just-update-wordpress-4ead)
-- [How to run Kali Linux from USB](https://dev.to/adityapidurkar/how-to-run-kali-linux-from-usb-5c5g)
 <!-- BLOG-POST-LIST:END -->
 
 <p align="center">
